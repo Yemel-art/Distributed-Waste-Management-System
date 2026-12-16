@@ -1,6 +1,6 @@
 # Admin and analytics UI (Feature 42)
 
-**Service:** `frontend/dashboard` · **Owner (IMP):** <FULL NAME> (@Yemel-art) · **Status:** draft (code in review) · **Last updated:** 2026-12-16
+**Service:** `frontend/dashboard` · **Owner (IMP):** YEMELI TANE LOIC DIVINE (@Yemel-art), matricule ICTU20233882 · **Status:** draft (code in review) · **Last updated:** 2026-12-16
 
 !!! info "Status: draft"
     The code is in `frontend/dashboard/src/features/admin/`, in the same pull request as this
